@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: bioio-czi
-  version: "3.0.0"
+  version: "5.0.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/bioio_czi-${{ version }}.tar.gz
-  sha256: a6d496197c57e0fdb1b51c13ca28d97ed72c547e04d359f92600cd4bbc2b428b
+  sha256: 536bc99c51579359395279aa486d7fb36064eccf7b2d7ae05c37bb43465a0ee0
 
 build:
   number: 0
@@ -42,10 +42,10 @@ requirements:
 
 tests:
   - python:
-     imports:
-       - bioio_czi
-     pip_check: true
-     python_version:
+      imports:
+        - bioio_czi
+      pip_check: true
+      python_version:
         - ${{ python_min }}.*
         - "*"
   - script:
@@ -57,7 +57,7 @@ tests:
 about:
   homepage: https://github.com/bioio-devs/bioio-czi
   documentation: https://github.com/bioio-devs/bioio-czi
-  license:  GPL-3.0-only
+  license: GPL-3.0-only
   license_file: LICENSE
   summary: A Bioio reader plugin for reading czi images.
 
